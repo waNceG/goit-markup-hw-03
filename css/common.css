@@ -1,0 +1,13 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff;
+    color: #434455;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
